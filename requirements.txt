@@ -1,0 +1,8 @@
+# Python dependencies for the phishing URL cross-dataset experiments.
+# Install with: python -m pip install -r requirements.txt
+
+numpy
+pandas
+scipy
+scikit-learn>=1.3
+matplotlib

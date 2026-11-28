@@ -1,0 +1,16 @@
+{
+  "PhiUSIIL": {
+    "rows_after_dedup": 235370,
+    "duplicates_removed": 425,
+    "unique_hostnames": 220077,
+    "phishing_share": 0.4270722691931852
+  },
+  "Hannousse": {
+    "rows_after_dedup": 11427,
+    "duplicates_removed": 3,
+    "unique_hostnames": 8241,
+    "phishing_share": 0.4998687319506432
+  },
+  "exact_url_overlap_between_datasets": 51,
+  "hostname_overlap_between_datasets": 573
+}
